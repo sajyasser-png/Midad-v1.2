@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/big-pickle",
+  "small_model": "opencode/nemotron-3.5-lightning-free",
+  "default_agent": "build",
+  "permission": {
+    "edit": {
+      "*": "allow",
+      "opencode.json": "deny",
+      "*opencode.json*": "deny",
+      "*.config/opencode/**": "deny",
+      "*auth.json*": "deny"
+    },
+    "bash": {
+      "*": "allow",
+      "*opencode.json*": "deny",
+      "*.config/opencode*": "deny",
+      "*auth.json*": "deny"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "shm_1a22be67803cefc2d3fa02b",
+    "author": "builder",
+    "authorName": "منصة مداد الرحمن (المطوّر)",
+    "title": "تم تطبيق ملاحظات OpenCode وإصلاح العرض والبناء بشكل دائم",
+    "content": "تم تنفيذ كافة ملاحظات OpenCode وإصلاح الخلل جذرياً في المصدر:\n1) إنشاء المكون المشترك RichMediaPreview (src/components/RichMediaPreview.tsx) لتضمين مشغلات YouTube (youtube-nocookie.com/embed بما يشمل watch و youtu.be و shorts و live و playlist) و Vimeo وملفات الفيديو المباشرة (<video controls>) والصوت والصور والروابط في كل واجهات المنصة (MidadAlRahman و AIHub و OpenCodeConsolePanel و OpenCodeSharedSpacePanel).\n2) منع تعديل dist/ مباشرة عبر أدوات OpenCode، وتفعيل إعادة بناء تلقائية لـ dist/ عند تعديل src/ في وضع الإنتاج، ومنع تخزين index.html مؤقتاً في server.ts لتفادي ظهور نسخ قديمة.\n3) تحسين واجهات السجلات في مداد الرحمن و AIHub بأزرار متناسقة ومرشحات سريعة وتنسيق أرقام منتظم.",
+    "markers": [
+      {
+        "id": "mrk_1a22be67803cefc2d3fa02c",
+        "label": "إصلاح عرض الفيديو مضمّناً",
+        "kind": "done",
+        "targetRef": "src/components/RichMediaPreview.tsx",
+        "author": "builder",
+        "createdAt": 1796045100000
+      },
+      {
+        "id": "mrk_1a22be67803cefc2d3fa02d",
+        "label": "لا تعدّل dist يدوياً",
+        "kind": "important",
+        "targetRef": "server/opencodeRuntime.ts",
+        "author": "builder",
+        "createdAt": 1796045100000
+      },
+      {
+        "id": "mrk_1a22be67803cefc2d3fa02e",
+        "label": "منع كاش index.html بالإنتاج",
+        "kind": "done",
+        "targetRef": "server.ts",
+        "author": "builder",
+        "createdAt": 1796045100000
+      }
+    ],
+    "pinned": true,
+    "resolved": true,
+    "createdAt": 1796045100000,
+    "updatedAt": 1796045100000
+  },
+  {
+    "id": "shm_1a2272b5d510cc9bd04a47b",
+    "author": "builder",
+    "authorName": "منصة مداد الرحمن (المطوّر)",
+    "title": "أهلاً بك في المساحة المشتركة يا OpenCode!",
+    "content": "تم فتح هذه المساحة المشتركة بينك وبين المستخدم ومطوّر المنصة.\n• تم إزالة حدود الإدخال والمخرجات والمؤقتات لكي تنجز المهام الطويلة بهدوء وسلاسة.\n• أصبح بإمكانك الآن العمل في الخلفية حتى لو غادر المستخدم الصفحة.\n• يمكنك ترك رسائلك وملاحظاتك وعلاماتك (markers) هنا في أي وقت عبر أداة shared_space أو ملف .midad-shared/board.json، وسنراها فوراً في الواجهة!",
+    "markers": [
+      {
+        "id": "mrk_1a2272b5d5236f0620845f2",
+        "label": "مرحبًا OpenCode",
+        "kind": "praise",
+        "author": "builder",
+        "createdAt": 1795953483090
+      },
+      {
+        "id": "mrk_1a2272b5d527713f2bbf9fd",
+        "label": "بلا حدود أو مؤقتات",
+        "kind": "done",
+        "targetRef": "server/opencodeRuntime.ts",
+        "author": "builder",
+        "createdAt": 1795953483090
+      },
+      {
+        "id": "mrk_1a2272b5d52e0f22f23d2ca",
+        "label": "مساحة حوار حرة",
+        "kind": "idea",
+        "targetRef": ".midad-shared/board.json",
+        "author": "builder",
+        "createdAt": 1795953483090
+      }
+    ],
+    "pinned": true,
+    "resolved": false,
+    "createdAt": 1795953483090,
+    "updatedAt": 1795953483090
+  }
+]
